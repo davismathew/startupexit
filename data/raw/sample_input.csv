@@ -1,0 +1,6 @@
+company_name,invested_m,ownership_pct,sector,stage,geo,arr_m,growth_pct,gross_margin_pct,burn_multiple,runway_months,headcount,investor_quality,founder_prior_exit,down_round_flag,market_multiple,months_since_last_round
+Acme AI,20.0,18.0,AI,SeriesB,US,22.0,140.0,80.0,1.2,24,180,5,1,0,12.5,6
+Finco,10.0,20.0,Fintech,SeriesA,Europe,8.0,90.0,65.0,2.1,14,90,3,0,0,7.0,12
+HealthPlus,5.0,15.0,HealthTech,SeriesA,US,4.5,70.0,72.0,2.8,10,60,2,0,1,5.5,18
+CloudBase,15.0,16.0,Infra,SeriesB,US,15.0,100.0,75.0,1.8,20,130,4,1,0,9.0,9
+MarketMaker,8.0,22.0,Marketplace,SeriesA,India,6.0,60.0,45.0,3.5,8,75,2,0,1,4.5,15
